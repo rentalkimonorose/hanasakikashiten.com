@@ -1,0 +1,82 @@
+@charset "utf-8";
+
+/* ==============================
+PC sweets Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.09;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/sweets/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* intro
+----------------------------- */
+#intro {
+	padding-bottom: 80px;
+}
+
+/* item
+----------------------------- */
+section.item {
+	padding-top: 0;
+}
+.item .inner {
+	background: url(../img/bg_dot.png) 0 0 repeat;
+	height: 750px;
+}
+/* txts */
+.item .txts,
+.item .txts a {
+	width: 360px;
+	height: 360px;
+}
+.item .txts {
+	position: absolute;
+	bottom: 96px;
+	z-index: 100;
+}
+.item:nth-of-type(even) .txts {
+	right: 0;
+}
+.item .txts a {
+	align-items: center;
+	background-color: #ce0000;
+	display: flex;
+	color: white;
+	justify-content: center;
+	text-align: center;
+	transition: background-color .5s;
+}
+.item .txts a:hover {
+	background-color: rgba(206,0,0,.5);
+	text-decoration: none;
+}
+.item .click {
+	color: #1a0b00;
+	font-family: "ro-san-std", sans-serif;
+	font-size: 24px;
+	font-weight: 700;
+	letter-spacing: .2em;
+	transform: rotate(-16deg);
+}
+/* photo */
+.item .photo {
+	overflow: hidden;
+	position: absolute;
+	top: 0;
+}
+.item .photo img {
+	display: block;
+	transition: transform .3s;
+}
+.item .photo img:hover {
+	transform: scale(1.1);
+	transition: .3s;
+}
+.item:nth-of-type(odd) .photo {
+	right: 0;
+}

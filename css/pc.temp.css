@@ -1,0 +1,220 @@
+@charset "utf-8";
+
+/* ==============================
+PC temp layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.08;
+================================= */
+
+/* Foundation
+================================= */
+/* base
+----------------------------- */
+body {
+	background-color: white;
+	color: #1a0b00;
+	font: 16px/2.0 "fot-tsukubrdgothic-std", sans-serif;
+	font-feature-settings: "palt";
+	height: 100%;
+	overflow-x: hidden;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-text-size-adjust: 100%;
+}
+img[src$=".svg"] {
+	width: 100%;
+}
+a {
+	color: #ce0000;
+	text-decoration: none;
+}
+a:hover {
+	text-decoration: underline;
+}
+
+/* component
+================================= */
+/* inner
+----------------------------- */
+.inner {
+	clear: both;
+	overflow: hidden;
+	position: relative;
+}
+.inner.is-pc {
+	margin-right: 40px;
+	margin-left: 40px;
+}
+.inner.is-v {
+	overflow: visible;
+}
+
+/* float
+----------------------------- */
+.tile,
+.tile--pc {
+	display: flex;
+	flex-wrap: wrap;
+}
+.tile > li,
+.tile--pc > li {
+	list-style: none;
+}
+.tile.is-sb,
+.tile--pc.is-sb {
+	justify-content: space-between;
+}
+.tile.is-c,
+.tile--pc.is-c {
+	justify-content: center;
+}
+
+/* Utitlity
+================================= */
+/* clear
+----------------------------- */
+.clear {
+	clear: both;
+}
+.clearfix::after {
+	clear: both;
+	content: "";
+	display: block;
+}
+
+/* align
+----------------------------- */
+.center,
+.center--pc {
+	text-align: center;
+}
+
+/* hidden
+----------------------------- */
+.hdn,
+.hdn--pc {
+	display: none !important;
+}
+
+/* Layout
+================================= */
+/* header
+----------------------------- */
+h1 {
+	overflow: hidden;
+	position: absolute;
+	width: 0;
+	height: 0;
+}
+/* logo */
+#header .logo {
+	position: absolute;
+	top: 0;
+	left: calc(50% - 120px);
+	width: 240px;
+	height: 240px;
+	z-index: 1000;
+}
+#header .logo a {
+	display: block;
+	transition: opacity .5s;
+}
+#header .logo a:hover {
+	opacity: .5;
+}
+
+/* main
+----------------------------- */
+.temp__slider,
+.temp__slider li {
+	width: 100%;
+	height: calc(100vh - 80px);
+}
+#temp__slider01 {
+	background: url(../img/temp/photo_hero01_pc.jpg) center center no-repeat;
+	background-size: cover;
+}
+#temp__slider02 {
+	background: url(../img/temp/photo_hero02_pc.jpg) center center no-repeat;
+	background-size: cover;
+}
+#temp__slider03 {
+	background: url(../img/temp/photo_hero03_pc.jpg) center center no-repeat;
+	background-size: cover;
+}
+#temp__slider04 {
+	background: url(../img/temp/photo_hero04_pc.jpg) center center no-repeat;
+	background-size: cover;
+}
+#temp__slider05 {
+	background: url(../img/temp/photo_hero05_pc.jpg) center bottom no-repeat;
+	background-size: cover;
+}
+
+/* footer
+----------------------------- */
+/* news */
+#news {
+	background-color: rgba(255,255,255,.5);
+	box-sizing: border-box;
+	line-height: 80px;
+	position: absolute;
+	left: 0;
+	bottom: 80px;
+	width: 100%;
+	height: 80px;
+	z-index: 1000;
+}
+#news dl {
+	display: flex;
+}
+#news dt {
+	font-size: 14px;
+	margin-right: 40px;
+}
+#news a {
+	text-decoration: underline;
+}
+#news a:hover {
+	text-decoration: none;
+}
+.sns p {
+	font-size: 10px;
+	margin-left: 10px;
+}
+.sns a {
+	color: #1a0b00;
+	transition: color .5s;
+}
+.sns a:hover {
+	color: #ce0000;
+}
+/* shop */
+#shop {
+	background-color: #ce0000;
+	box-sizing: border-box;
+	color: white;
+	line-height: 80px;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: 80px;
+	z-index: 1000;
+}
+#shop a {
+	color: white;
+	text-decoration: underline;
+}
+#shop a:hover {
+	text-decoration: none;
+}
+#shop h2 {
+	font-weight: bold;
+	margin-right: 20px;
+}
+#copyright {
+	font-size: 12px;
+	letter-spacing: .1em;
+	margin-left: auto;
+}

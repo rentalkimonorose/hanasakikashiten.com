@@ -1,0 +1,183 @@
+@charset "utf-8";
+
+/* ==============================
+PC contact Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.10;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	position: relative;
+}
+#header,
+.home__slider,
+.home__slider li {
+	width: 100%;
+	height: 100vh;
+}
+/* head */
+#header__head {
+	height: calc(100vh - 96px);
+}
+.home__slider {
+	position: absolute;
+	top: -100vh;
+	left: 0;
+	z-index: -1;
+}
+#home__slider01 {
+	background: url(../img/home/photo_hero01_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#home__slider02 {
+	background: url(../img/home/photo_hero02_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#home__slider03 {
+	background: url(../img/home/photo_hero03_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#home__slider04 {
+	background: url(../img/home/photo_hero04_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#home__slider05 {
+	background: url(../img/home/photo_hero05_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#home__slider06 {
+	background: url(../img/home/photo_hero06_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* intro
+----------------------------- */
+#intro {
+	padding-top: 96px;
+	padding-bottom: 0;
+}
+#intro .inner {
+	background: url(../img/home/bg_intro.jpg) center no-repeat;
+	background-size: cover;
+	box-sizing: border-box;
+	overflow: visible;
+	text-align: center;
+	margin-bottom: 200px;
+	padding: 96px;
+}
+#intro .ico {
+	display: block;
+	margin: -110px auto 96px;
+	width: 32px;
+}
+#intro .ico img {
+	width: 32px;
+}
+#intro .txt {
+	font-size: 18px;
+}
+#intro .btn {
+	margin-bottom: -170px;
+}
+/* slider */
+.intro__slider img {
+	width: 100%;
+}
+
+/* sweets
+----------------------------- */
+#sweets {
+	padding-bottom: 96px;
+}
+#sweets__list li {
+	text-align: center;
+	margin: 0 20px;
+	width: 400px;
+}
+#sweets__list a {
+	color: white;
+	display: block;
+	transition: opacity .5s;
+}
+#sweets__list a:hover {
+	opacity: .3;
+	text-decoration: none
+}
+#sweets__list .photo {
+	margin-bottom: 36px;
+}
+#sweets__list .photo img {
+	width: 100%;
+}
+
+/* about
+----------------------------- */
+#about {
+	padding-bottom: 96px;
+}
+#about__list li {
+	text-align: center;
+	width: calc((100% - 120px) / 4);
+}
+#about__list li:not(:last-child) {
+	margin-right: 40px;
+}
+#about__list .photo {
+	margin-bottom: -10px;
+}
+#about__list .photo img {
+	width: 100%;
+}
+#about__list .ico img,
+#about__list .ico amp-img {
+	height: 36px;
+}
+#about__list h3 {
+	margin-top: 16px;
+}
+#about__list .txt {
+	color: #1a0b00;
+}
+
+/* news
+----------------------------- */
+#news {
+	padding-top: 96px;
+	padding-bottom: 96px;
+}
+#news .inner {
+	background-color: #fbf8ea;
+	box-sizing: border-box;
+	padding: 96px 96px 120px;
+}
+#news__list li {
+	width: calc(33.333% - 26.666px);
+}
+#news__list li:not(:last-child) {
+	margin-right: 40px;
+}
+#news__list a {
+	display: block;
+	transition: opacity .5s;
+}
+#news__list a:hover {
+	opacity: .3;
+	text-decoration: none
+}
+#news__list .photo {
+	margin-bottom: 32px;
+}
+#news__list .photo img {
+	width: 100%;
+}
+#news__list h3 {
+	color: #1a0b00;
+	line-height: 1.6;
+	margin-bottom: 8px;
+}
+#news__list .date {
+	color: #ce0000;
+	font-size: 12px;
+}

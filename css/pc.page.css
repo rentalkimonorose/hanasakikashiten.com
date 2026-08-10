@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+/* ==============================
+PC page layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.10;
+================================= */
+
+/* header
+----------------------------- */
+#rules #header {
+	background: url(../img/rules/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+#notfound #header {
+	background: url(../img/rules/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* rules
+----------------------------- */
+#rules section h3 {
+	margin-top: 32px;
+}
+.sign {
+	text-align: right;
+}

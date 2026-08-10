@@ -1,0 +1,112 @@
+@charset "utf-8";
+
+/* ==============================
+PC about Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.09;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/about/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* nav
+----------------------------- */
+#about__list li,
+#about__list a,
+#about__list div {
+	width: 270px;
+	height: 270px;
+}
+#about__list a {
+	display: block;
+}
+#about__list a:hover {
+	text-decoration: none;
+}
+#about__list div {
+	align-items: center;
+	background-color: rgba(251,248,234,.8);
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	transition: background-color .5s;
+	border-radius: 136px;
+}
+#about__list a:hover div {
+	background-color: rgba(251,248,234,0);
+}
+#about__list li {
+	font-size: 24px;
+	line-height: 1.6;
+}
+#about__list li:not(:nth-child(4)):not(:last-child) {
+	margin-right: 40px;
+}
+#about__list li:nth-child(5) {
+	margin-left: 136px;
+}
+#about__list li:nth-child(-n + 4) {
+	margin-bottom: 40px;
+}
+#about__list .eng {
+	display: block;
+	margin-top: 8px;
+}
+#about__list__location {
+	background: url(../img/about/photo_intro_location.jpg) center no-repeat;
+}
+#about__list__fruits {
+	background: url(../img/about/photo_intro_fruits.jpg) center no-repeat;
+}
+#about__list__additivefree {
+	background: url(../img/about/photo_intro_additivefree.jpg) center no-repeat;
+}
+#about__list__madeinjapan {
+	background: url(../img/about/photo_intro_madeinjapan.jpg) center no-repeat;
+}
+#about__list__handmade {
+	background: url(../img/about/photo_intro_handmade.jpg) center no-repeat;
+}
+#about__list__souvenir {
+	background: url(../img/about/photo_intro_souvenir.jpg) center no-repeat;
+}
+#about__list__anniversary {
+	background: url(../img/about/photo_intro_anniversary.jpg) center no-repeat;
+}
+
+/* item
+----------------------------- */
+section.item {
+	padding-top: 0;
+}
+/* photos */
+.item .photos {
+	margin-bottom: 64px;
+}
+.item .photos p {
+	width: 33.333%;
+}
+.item .photos img {
+	width: 100%;
+}
+/* ttl */
+.item .ttl {
+	margin-right: 64px;
+	width: 568px;
+}
+.item .ttl .eng {
+	background: url(../img/pict_dot.png) 0 bottom repeat-x;
+	background-size: 12px;
+	padding-bottom: 44px;
+}
+/* txts */
+.item .txts {
+	width: 568px;
+}
+.item .btn {
+	margin: 0;
+}

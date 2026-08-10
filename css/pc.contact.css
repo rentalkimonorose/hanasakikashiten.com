@@ -1,0 +1,94 @@
+@charset "utf-8";
+
+/* ==============================
+PC contact Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.10;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/contact/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* inquiry
+----------------------------- */
+#inquiry .tels {
+	margin-bottom: 24px;
+}
+#inquiry .tels div {
+	align-items: baseline;
+	font-size: 24px;
+	letter-spacing: .02em;
+	line-height: 1.6;
+}
+#inquiry .tels h4 {
+	width: 96px;
+}
+#inquiry .tel a {
+	color: #1a0b00;
+	font-size: 40px;
+}
+#inquiry .tel a:hover {
+	text-decoration: none;
+}
+#inquiry .note {
+	margin-bottom: 40px;
+}
+/* form */
+.required {
+	background-color: #ce0000;
+	color: white;
+	display: inline-block;
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 1;
+	border-radius: 6px;
+	margin: 0 6px;
+	padding: 6px;
+}
+#contactform .required {
+	float: right;
+}
+#contactform {
+	background-color: #f6f5f5;
+	box-sizing: border-box;
+	margin-top: 16px;
+	padding: 64px;
+}
+#contactform dl {
+	align-items: center;
+	display: flex;
+	margin-bottom: 32px;
+}
+#contactform dt {
+	font-weight: 700;
+	margin-right: 24px;
+	width: 320px;
+}
+#contactform dd {
+	width: 100%;
+}
+#contact__submit {
+	background-color: #ce0000;
+	box-sizing: border-box;
+	color: white;
+	cursor: pointer;
+	display: block;
+	font: 20px/60px "fot-tsukubrdgothic-std", sans-serif;
+	font-weight: 700;
+	letter-spacing: .1em;
+	text-align: center;
+	transition: background-color .5s, color .5s;
+	border: 1px solid #ce0000;
+	margin: 56px auto 16px;
+	width: 540px;
+	height: 64px;
+}
+#contact__submit:hover {
+	background-color: transparent;
+	border-color: #ce0000;
+	color: #ce0000;
+}

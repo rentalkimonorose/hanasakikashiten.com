@@ -1,0 +1,72 @@
+@charset "utf-8";
+
+/* ==============================
+Smartphone about Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.09;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/about/photo_hero.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* nav
+----------------------------- */
+#about__list li {
+	text-align: center;
+	margin: -1px auto 0;
+	width: 100%;
+	max-width: 270px;
+}
+#about__list a {
+	background-color: transparent;
+	color: #ce0000;
+	display: block;
+	font-size: 16px;
+	line-height: 48px;
+	text-decoration: none;
+	border: 1px solid #ce0000;
+	height: 48px;
+}
+#about__list .eng {
+	display: none;
+}
+#about__list i {
+	padding-left: 8px;
+}
+
+/* item
+----------------------------- */
+section.item {
+	padding-top: 0;
+}
+/* photos */
+.item .photos {
+	margin-bottom: 36px;
+}
+@media only screen and (max-width: 959px){
+	.item .photos p {
+		width: 50%;
+	}
+	.item .photos p:last-child {
+		display: none;
+	}
+}
+@media only screen and (min-width: 960px){
+	.item .photos p {
+		width: 33.333%;
+	}
+}
+.item .photos img {
+	width: 100%;
+}
+/* ttl */
+.item .ttl {
+	background: url(../img/pict_dot.png) 0 bottom repeat-x;
+	background-size: 7px;
+	padding-bottom: 24px;
+	width: 100%;
+}

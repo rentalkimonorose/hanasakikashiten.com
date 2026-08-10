@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+/* ==============================
+Smartphone sweets Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.09;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/sweets/photo_hero.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* item
+----------------------------- */
+section.item {
+	padding-top: 0;
+}
+.item .inner {
+	background: url(../img/bg_dot.png) 0 0 repeat;
+	background-size: 25px;
+}
+/* txts */
+.item .txts,
+.item .txts a {
+	max-width: 360px;
+}
+.item .txts {
+	margin: 0 auto;
+}
+.item .txts a {
+	background-color: #ce0000;
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 40px 0 48px;
+}
+.item .click {
+	color: #1a0b00;
+	font-family: "ro-san-std", sans-serif;
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: .2em;
+	transform: rotate(-16deg);
+}
+/* photo */
+.item .photo {
+	text-align: center;
+}
+.item .photo img {
+	width: 100%;
+	max-width: 1000px;
+}

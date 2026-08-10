@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+/* ==============================
+PC access Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.10;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/access/photo_hero_pc.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* intro
+----------------------------- */
+.gmap {
+	margin-bottom: 80px;
+	width: 100%;
+	height: 640px;
+}
+#intro h2 em {
+	font-size: 32px;
+}
+#intro address {
+	font-size: 20px;
+	margin: 16px 0;
+}
+#intro .train {
+	margin-bottom: 24px;
+}
+#intro .tels {
+	margin-left: auto;
+	width: 330px;
+}
+#intro .tels div {
+	align-items: baseline;
+	letter-spacing: .02em;
+	line-height: 1.6;
+}
+#intro .tels h4 {
+	font-size: 18px;
+	width: 56px;
+}
+#intro .tels p {
+	font-size: 24px;
+}
+#intro .tels .btn {
+	margin-top: 24px;
+}
+#intro .tel a {
+	color: #1a0b00;
+}
+/* photos */
+#intro .photos {
+	margin-top: 120px;
+}
+#intro .photos p {
+	width: 33.333%;
+}
+#intro .photos img {
+	width: 100%;
+}

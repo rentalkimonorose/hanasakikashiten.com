@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+/* ==============================
+Smartphone access Layout
+Site Name: Hanasaki Kashiten;
+Date: 2018.10;
+================================= */
+
+/* header
+----------------------------- */
+#header {
+	background: url(../img/access/photo_hero.jpg) center no-repeat;
+	background-size: cover;
+}
+
+/* intro
+----------------------------- */
+.gmap {
+	margin-bottom: 40px;
+	width: 100%;
+	height: 480px;
+}
+#intro h2 {
+	margin-bottom: 16px;
+}
+#intro h2 em {
+	font-size: 26px;
+}
+#intro address {
+	font-size: 20px;
+	margin-bottom: 24px;
+}
+#intro .train {
+	margin-bottom: 24px;
+}
+#intro .tels {
+	margin-top: 24px;
+}
+#intro .tels div {
+	align-items: baseline;
+	letter-spacing: .02em;
+	line-height: 1.6;
+}
+#intro .tels h4 {
+	width: 48px;
+}
+#intro .tel a {
+	color: #1a0b00;
+	font-size: 32px;
+	text-decoration: underline;
+}
+#intro .tels .btn {
+	margin-top: 36px;
+}
+/* photos */
+#intro .photos {
+	margin-top: 64px;
+}
+#intro .photos p {
+	width: 50%;
+}
+#intro .photos img {
+	width: 100%;
+}
