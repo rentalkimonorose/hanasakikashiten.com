@@ -1,8 +1,8 @@
 {
   "host": "s58.coreserver.jp",
-  "username": "your_ftp_username",
-  "password": "your_ftp_password",
+  "username": "seeds.kashiten",
+  "password": "YOUR_FTP_PASSWORD_HERE",
   "port": 21,
-  "remote_path": "/public_html/miyagawacho-hanasaki.com",
+  "remote_path": "/",
   "use_tls": false
 }
