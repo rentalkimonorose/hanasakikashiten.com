@@ -40,6 +40,8 @@ add_filter( 'wp_calculate_image_srcset', '__return_false' );
 //http://blog.makotokw.com/2014/05/16/disable-wordpress-xml-rpc-again/
 add_filter('xmlrpc_enabled', '__return_false');
 
+//WordPressのバージョン情報を非表示（head内とRSS）
+add_filter('the_generator', '__return_empty_string');
 
 //--------------------------
 //コメントフォーム

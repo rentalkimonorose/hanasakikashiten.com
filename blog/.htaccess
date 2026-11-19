@@ -1,15 +1,4 @@
 #SITEGUARD_PLUGIN_SETTINGS_START
-#==== SITEGUARD_DISABLE_XMLRPC_SETTINGS_START
-<Files xmlrpc.php>
-    <IfModule authz_core_module>
-        Require all denied
-    </IfModule>
-    <IfModule !authz_core_module>
-        Order allow,deny
-        Deny from all
-    </IfModule>
-</Files>
-#==== SITEGUARD_DISABLE_XMLRPC_SETTINGS_END
 #SITEGUARD_PLUGIN_SETTINGS_END
 
 # BEGIN WordPress

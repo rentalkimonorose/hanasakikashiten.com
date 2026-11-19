@@ -52,14 +52,14 @@ define('DB_COLLATE', '');
  *
  * @since 2.6.0
  */
-define('AUTH_KEY',         'b{wUmC[RI*f|7Tc`Q^m V:5NOiLJ5S)L-?NgH8.j}xU!f,ei8p(`M^-b6M0SRNM#');
-define('SECURE_AUTH_KEY',  'YDE@>FhL`rO`d4u$$BhT/<Vup h$&8$6tIPRRpbHL8#jeJ{a.EaU-NBY2d@I|.,O');
-define('LOGGED_IN_KEY',    'Oo2H2f6/C.Y`PKa.$:S2jpXCrfQ:0+n]!eR{y~h=LiO9wb)34Zjqb{3nr@/EFvfK');
-define('NONCE_KEY',        'zX>T!@bs2r9vSg9p&F*rqd4F}rpo*= #qu$vvptV-v|2s2x0n&Y-3$QkOhrmSWCx');
-define('AUTH_SALT',        ')N5gy;r*+*_G;F?Ft >2lZTFvP<@ 0p7VFV$Ls{t^G%7*{+I6: ]!Rl[[==s:(3r');
-define('SECURE_AUTH_SALT', '&xb_=soVL+SSGjeol]Fm~{K?FF{qYzu]dSdcMXAf4SM/|HjSPan8Pu^l0|uM<1,h');
-define('LOGGED_IN_SALT',   'ZBo$iu;1y|2xcyn.uFoz,*Gj3{IOw$TgJ5S,gNfY#NMUG*n?vWmVZ:9<7a_E|A$s');
-define('NONCE_SALT',       'YwbzFwC9gc2<Zl^?r2Ku@Q_q+w=rtIM_G-v4r7wb<W-sK0-4z.B5d |*^j;!b~`u');
+define('AUTH_KEY',         '>LkcCv=&7Gr.C?SM7tH4-y~X)+]|P/z#HK~|q5w$,{jRs}a:2/z&Ywj/|]=_ON<!');
+define('SECURE_AUTH_KEY',  '&<U7faXQqW/lcGnq9d-N62mC|,4f3cTe90BFO$En%bV!TxM5yG]ys8ZsCs6|zB3~');
+define('LOGGED_IN_KEY',    'i#b|x|WRv8fEV,x,VRcHhCrHfPq5ZaA++$4Dw2mAIN[rOsP`O]+CuN=R)mzilWj,');
+define('NONCE_KEY',        'S,PNB60  AfRpR?a+jo?6dqCg]FZvAt,0?hX+mu.^rdhbw^MU^}LE(tePx=aSJ_N');
+define('AUTH_SALT',        'kdqgIq|gP~:SE_F{?+_6QdV0aV6lTw*V(#x d^+LkVA1nBGS=J(jZ7+x9~`]mmC`');
+define('SECURE_AUTH_SALT', '9Q[IRcPN0]G@i&eA#,-mXqE/s~!HS+gER/)Ys9Aij Qf#q9T`O/4,rgQ4M4>=G*]');
+define('LOGGED_IN_SALT',   'Z2*zu_pip!_zSuQaTP*/sv|Q!iBx,qQ}4T5yE[{<V>q;8#/!qlz]M!M[$;^j}S S');
+define('NONCE_SALT',       'r_>p9?>qXfr!-(Ba$wYJ{o[>toD1[/rNI!K!&v2J~-]$C.yOZ|J*yyl>]Zg/pkI<');
 
 /**#@-*/
 
@@ -105,8 +105,8 @@ function remove_xmlrpc_pingback_ping($methods) {
 	return $methods;
 }
 
-//全ての自動更新を停止
-define( 'AUTOMATIC_UPDATER_DISABLED', true );
+//WP本体のマイナーアップデート自動化
+define('WP_AUTO_UPDATE_CORE', 'minor');
 
 //ファイル編集の無効化
 define('DISALLOW_FILE_EDIT', true);
